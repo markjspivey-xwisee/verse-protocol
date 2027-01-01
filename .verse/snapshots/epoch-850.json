@@ -1,0 +1,2303 @@
+{
+  "epoch": 850,
+  "computedAt": "2027-01-01T10:25:42.401Z",
+  "merkleRoot": "f9d6e0fd0748e75bdddfd1bd06a201c1d54eb585fde717fb4e9f4bea3e1c7177",
+  "scores": {
+    "v1": {
+      "total": 215.4,
+      "normalized": 1
+    },
+    "v10": {
+      "total": 0.55,
+      "normalized": 0.0025533890436397404
+    },
+    "v100": {
+      "total": 95.75,
+      "normalized": 0.44452181987000927
+    },
+    "v101": {
+      "total": 94.89999999999999,
+      "normalized": 0.4405756731662024
+    },
+    "v102": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v103": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v104": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v105": {
+      "total": 104.55,
+      "normalized": 0.4853760445682451
+    },
+    "v106": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v107": {
+      "total": 103.7,
+      "normalized": 0.48142989786443824
+    },
+    "v108": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v109": {
+      "total": 102.85,
+      "normalized": 0.47748375116063135
+    },
+    "v11": {
+      "total": 3.324,
+      "normalized": 0.01543175487465181
+    },
+    "v110": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v111": {
+      "total": 102,
+      "normalized": 0.4735376044568245
+    },
+    "v112": {
+      "total": 94.05,
+      "normalized": 0.4366295264623955
+    },
+    "v113": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v114": {
+      "total": 93.2,
+      "normalized": 0.43268337975858867
+    },
+    "v115": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v116": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v117": {
+      "total": 101.14999999999999,
+      "normalized": 0.4695914577530176
+    },
+    "v118": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v119": {
+      "total": 100.3,
+      "normalized": 0.46564531104921075
+    },
+    "v12": {
+      "total": 1.8583333333333332,
+      "normalized": 0.008627359950479727
+    },
+    "v120": {
+      "total": 92.35,
+      "normalized": 0.4287372330547818
+    },
+    "v121": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v122": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v123": {
+      "total": 91.5,
+      "normalized": 0.4247910863509749
+    },
+    "v124": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v125": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v126": {
+      "total": 99.45,
+      "normalized": 0.4616991643454039
+    },
+    "v127": {
+      "total": 90.65,
+      "normalized": 0.42084493964716807
+    },
+    "v128": {
+      "total": 98.6,
+      "normalized": 0.457753017641597
+    },
+    "v129": {
+      "total": 89.8,
+      "normalized": 0.4168987929433612
+    },
+    "v13": {
+      "total": 1.4523333333333333,
+      "normalized": 0.00674249458372021
+    },
+    "v130": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v131": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v132": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v133": {
+      "total": 97.75,
+      "normalized": 0.45380687093779015
+    },
+    "v134": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v135": {
+      "total": 96.89999999999999,
+      "normalized": 0.4498607242339832
+    },
+    "v136": {
+      "total": 88.94999999999999,
+      "normalized": 0.41295264623955424
+    },
+    "v137": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v138": {
+      "total": 96.05,
+      "normalized": 0.4459145775301764
+    },
+    "v139": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v14": {
+      "total": 1.6083333333333332,
+      "normalized": 0.007466728567007117
+    },
+    "v140": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v141": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v142": {
+      "total": 95.2,
+      "normalized": 0.44196843082636955
+    },
+    "v143": {
+      "total": 94.35,
+      "normalized": 0.4380222841225626
+    },
+    "v144": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v145": {
+      "total": 93.5,
+      "normalized": 0.4340761374187558
+    },
+    "v146": {
+      "total": 88.1,
+      "normalized": 0.4090064995357474
+    },
+    "v147": {
+      "total": 87.25,
+      "normalized": 0.4050603528319406
+    },
+    "v148": {
+      "total": 92.64999999999999,
+      "normalized": 0.4301299907149489
+    },
+    "v149": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v15": {
+      "total": 1.356,
+      "normalized": 0.006295264623955432
+    },
+    "v150": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v151": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v152": {
+      "total": 91.8,
+      "normalized": 0.426183844011142
+    },
+    "v153": {
+      "total": 86.4,
+      "normalized": 0.4011142061281337
+    },
+    "v154": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v155": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v156": {
+      "total": 90.95,
+      "normalized": 0.4222376973073352
+    },
+    "v157": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v158": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v159": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v16": {
+      "total": 0.9823333333333333,
+      "normalized": 0.004560507582791705
+    },
+    "v160": {
+      "total": 90.1,
+      "normalized": 0.4182915506035283
+    },
+    "v161": {
+      "total": 89.25,
+      "normalized": 0.41434540389972147
+    },
+    "v162": {
+      "total": 85.55,
+      "normalized": 0.3971680594243268
+    },
+    "v163": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v164": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v165": {
+      "total": 88.4,
+      "normalized": 0.4103992571959146
+    },
+    "v166": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v167": {
+      "total": 84.69999999999999,
+      "normalized": 0.3932219127205199
+    },
+    "v168": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v169": {
+      "total": 83.85,
+      "normalized": 0.38927576601671304
+    },
+    "v17": {
+      "total": 0.7583333333333333,
+      "normalized": 0.0035205818632002474
+    },
+    "v170": {
+      "total": 87.55,
+      "normalized": 0.4064531104921077
+    },
+    "v171": {
+      "total": 83,
+      "normalized": 0.3853296193129062
+    },
+    "v172": {
+      "total": 86.69999999999999,
+      "normalized": 0.40250696378830075
+    },
+    "v173": {
+      "total": 82.15,
+      "normalized": 0.3813834726090994
+    },
+    "v174": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v175": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v176": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v177": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v178": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v179": {
+      "total": 81.3,
+      "normalized": 0.37743732590529244
+    },
+    "v18": {
+      "total": 0.25600000000000006,
+      "normalized": 0.001188486536675952
+    },
+    "v180": {
+      "total": 85.85,
+      "normalized": 0.3985608170844939
+    },
+    "v181": {
+      "total": 85,
+      "normalized": 0.3946146703806871
+    },
+    "v182": {
+      "total": 80.44999999999999,
+      "normalized": 0.37349117920148556
+    },
+    "v183": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v184": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v185": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v186": {
+      "total": 84.15,
+      "normalized": 0.39066852367688026
+    },
+    "v187": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v188": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v189": {
+      "total": 83.3,
+      "normalized": 0.3867223769730733
+    },
+    "v19": {
+      "total": 0.55,
+      "normalized": 0.0025533890436397404
+    },
+    "v190": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v191": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v192": {
+      "total": 79.6,
+      "normalized": 0.3695450324976787
+    },
+    "v193": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v194": {
+      "total": 82.44999999999999,
+      "normalized": 0.38277623026926644
+    },
+    "v195": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v196": {
+      "total": 78.75,
+      "normalized": 0.36559888579387184
+    },
+    "v197": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v198": {
+      "total": 81.6,
+      "normalized": 0.37883008356545955
+    },
+    "v199": {
+      "total": 77.9,
+      "normalized": 0.361652739090065
+    },
+    "v2": {
+      "total": 6.466666666666667,
+      "normalized": 0.030021665119158155
+    },
+    "v20": {
+      "total": 120.7,
+      "normalized": 0.5603528319405757
+    },
+    "v200": {
+      "total": 80.75,
+      "normalized": 0.3748839368616527
+    },
+    "v201": {
+      "total": 77.05,
+      "normalized": 0.3577065923862581
+    },
+    "v202": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v203": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v204": {
+      "total": 76.19999999999999,
+      "normalized": 0.3537604456824512
+    },
+    "v205": {
+      "total": 75.35,
+      "normalized": 0.34981429897864436
+    },
+    "v206": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v207": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v208": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v209": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v21": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v210": {
+      "total": 74.5,
+      "normalized": 0.3458681522748375
+    },
+    "v211": {
+      "total": 79.9,
+      "normalized": 0.3709377901578459
+    },
+    "v212": {
+      "total": 73.65,
+      "normalized": 0.34192200557103064
+    },
+    "v213": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v214": {
+      "total": 79.05,
+      "normalized": 0.36699164345403895
+    },
+    "v215": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v216": {
+      "total": 78.19999999999999,
+      "normalized": 0.36304549675023207
+    },
+    "v217": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v218": {
+      "total": 72.8,
+      "normalized": 0.33797585886722376
+    },
+    "v219": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v22": {
+      "total": 112.75,
+      "normalized": 0.5234447539461466
+    },
+    "v220": {
+      "total": 77.35,
+      "normalized": 0.35909935004642524
+    },
+    "v221": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v222": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v223": {
+      "total": 76.5,
+      "normalized": 0.35515320334261835
+    },
+    "v224": {
+      "total": 71.94999999999999,
+      "normalized": 0.3340297121634168
+    },
+    "v225": {
+      "total": 71.1,
+      "normalized": 0.33008356545961
+    },
+    "v226": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v227": {
+      "total": 75.65,
+      "normalized": 0.3512070566388115
+    },
+    "v228": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v229": {
+      "total": 70.25,
+      "normalized": 0.32613741875580315
+    },
+    "v23": {
+      "total": 119.85,
+      "normalized": 0.5564066852367687
+    },
+    "v230": {
+      "total": 74.8,
+      "normalized": 0.34726090993500464
+    },
+    "v231": {
+      "total": 73.94999999999999,
+      "normalized": 0.3433147632311977
+    },
+    "v232": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v233": {
+      "total": 69.4,
+      "normalized": 0.3221912720519963
+    },
+    "v234": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v235": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v236": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v237": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v238": {
+      "total": 73.1,
+      "normalized": 0.33936861652739087
+    },
+    "v239": {
+      "total": 72.25,
+      "normalized": 0.33542246982358404
+    },
+    "v24": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v240": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v241": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v242": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v243": {
+      "total": 68.55,
+      "normalized": 0.3182451253481894
+    },
+    "v244": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v245": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v246": {
+      "total": 67.69999999999999,
+      "normalized": 0.3142989786443825
+    },
+    "v247": {
+      "total": 66.85,
+      "normalized": 0.3103528319405756
+    },
+    "v248": {
+      "total": 71.4,
+      "normalized": 0.33147632311977715
+    },
+    "v249": {
+      "total": 66,
+      "normalized": 0.3064066852367688
+    },
+    "v25": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v250": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v251": {
+      "total": 70.55,
+      "normalized": 0.32753017641597026
+    },
+    "v252": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v253": {
+      "total": 65.15,
+      "normalized": 0.30246053853296195
+    },
+    "v254": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v255": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v256": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v257": {
+      "total": 64.3,
+      "normalized": 0.298514391829155
+    },
+    "v258": {
+      "total": 69.69999999999999,
+      "normalized": 0.3235840297121634
+    },
+    "v259": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v26": {
+      "total": 119,
+      "normalized": 0.552460538532962
+    },
+    "v260": {
+      "total": 63.449999999999996,
+      "normalized": 0.2945682451253482
+    },
+    "v261": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v262": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v263": {
+      "total": 68.85,
+      "normalized": 0.3196378830083565
+    },
+    "v264": {
+      "total": 62.6,
+      "normalized": 0.2906220984215413
+    },
+    "v265": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v266": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v267": {
+      "total": 68,
+      "normalized": 0.31569173630454966
+    },
+    "v268": {
+      "total": 61.75,
+      "normalized": 0.28667595171773447
+    },
+    "v269": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v27": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v270": {
+      "total": 60.9,
+      "normalized": 0.2827298050139276
+    },
+    "v271": {
+      "total": 67.15,
+      "normalized": 0.31174558960074283
+    },
+    "v272": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v273": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v274": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v275": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v276": {
+      "total": 66.3,
+      "normalized": 0.3077994428969359
+    },
+    "v277": {
+      "total": 65.44999999999999,
+      "normalized": 0.303853296193129
+    },
+    "v278": {
+      "total": 60.05,
+      "normalized": 0.2787836583101207
+    },
+    "v279": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v28": {
+      "total": 111.89999999999999,
+      "normalized": 0.5194986072423398
+    },
+    "v280": {
+      "total": 64.6,
+      "normalized": 0.2999071494893222
+    },
+    "v281": {
+      "total": 59.199999999999996,
+      "normalized": 0.2748375116063138
+    },
+    "v282": {
+      "total": 63.75,
+      "normalized": 0.2959610027855153
+    },
+    "v283": {
+      "total": 62.9,
+      "normalized": 0.29201485608170846
+    },
+    "v284": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v285": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v286": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v287": {
+      "total": 58.35,
+      "normalized": 0.270891364902507
+    },
+    "v288": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v289": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v29": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v290": {
+      "total": 62.05,
+      "normalized": 0.2880687093779016
+    },
+    "v291": {
+      "total": 57.5,
+      "normalized": 0.2669452181987001
+    },
+    "v292": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v293": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v294": {
+      "total": 61.199999999999996,
+      "normalized": 0.2841225626740947
+    },
+    "v295": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v296": {
+      "total": 56.65,
+      "normalized": 0.2629990714948932
+    },
+    "v297": {
+      "total": 60.35,
+      "normalized": 0.28017641597028786
+    },
+    "v298": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v299": {
+      "total": 55.8,
+      "normalized": 0.2590529247910863
+    },
+    "v3": {
+      "total": 3.3083333333333336,
+      "normalized": 0.015359021974620862
+    },
+    "v30": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v300": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v301": {
+      "total": 59.5,
+      "normalized": 0.276230269266481
+    },
+    "v302": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v303": {
+      "total": 54.949999999999996,
+      "normalized": 0.25510677808727944
+    },
+    "v304": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v305": {
+      "total": 58.65,
+      "normalized": 0.2722841225626741
+    },
+    "v306": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v307": {
+      "total": 54.1,
+      "normalized": 0.2511606313834726
+    },
+    "v308": {
+      "total": 57.8,
+      "normalized": 0.2683379758588672
+    },
+    "v309": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v31": {
+      "total": 111.05,
+      "normalized": 0.515552460538533
+    },
+    "v310": {
+      "total": 56.949999999999996,
+      "normalized": 0.2643918291550603
+    },
+    "v311": {
+      "total": 56.1,
+      "normalized": 0.2604456824512535
+    },
+    "v312": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v313": {
+      "total": 53.25,
+      "normalized": 0.24721448467966572
+    },
+    "v314": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v315": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v316": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v317": {
+      "total": 55.25,
+      "normalized": 0.2564995357474466
+    },
+    "v318": {
+      "total": 52.4,
+      "normalized": 0.24326833797585887
+    },
+    "v319": {
+      "total": 54.4,
+      "normalized": 0.2525533890436397
+    },
+    "v32": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v320": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v321": {
+      "total": 53.55,
+      "normalized": 0.24860724233983286
+    },
+    "v322": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v323": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v324": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v325": {
+      "total": 52.699999999999996,
+      "normalized": 0.24466109563602598
+    },
+    "v326": {
+      "total": 51.55,
+      "normalized": 0.23932219127205198
+    },
+    "v327": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v328": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v329": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v33": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v330": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v331": {
+      "total": 51.85,
+      "normalized": 0.24071494893221912
+    },
+    "v332": {
+      "total": 50.699999999999996,
+      "normalized": 0.2353760445682451
+    },
+    "v333": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v334": {
+      "total": 51,
+      "normalized": 0.23676880222841226
+    },
+    "v335": {
+      "total": 49.85,
+      "normalized": 0.23142989786443827
+    },
+    "v336": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v337": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v338": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v339": {
+      "total": 49,
+      "normalized": 0.22748375116063138
+    },
+    "v34": {
+      "total": 118.14999999999999,
+      "normalized": 0.548514391829155
+    },
+    "v340": {
+      "total": 50.15,
+      "normalized": 0.23282265552460538
+    },
+    "v341": {
+      "total": 49.3,
+      "normalized": 0.2288765088207985
+    },
+    "v342": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v343": {
+      "total": 48.15,
+      "normalized": 0.2235376044568245
+    },
+    "v344": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v345": {
+      "total": 48.449999999999996,
+      "normalized": 0.2249303621169916
+    },
+    "v346": {
+      "total": 47.3,
+      "normalized": 0.2195914577530176
+    },
+    "v347": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v348": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v349": {
+      "total": 46.449999999999996,
+      "normalized": 0.21564531104921075
+    },
+    "v35": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v350": {
+      "total": 47.6,
+      "normalized": 0.22098421541318478
+    },
+    "v351": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v352": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v353": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v354": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v355": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v356": {
+      "total": 46.75,
+      "normalized": 0.2170380687093779
+    },
+    "v357": {
+      "total": 45.6,
+      "normalized": 0.2116991643454039
+    },
+    "v358": {
+      "total": 45.9,
+      "normalized": 0.213091922005571
+    },
+    "v359": {
+      "total": 44.75,
+      "normalized": 0.207753017641597
+    },
+    "v36": {
+      "total": 117.3,
+      "normalized": 0.5445682451253482
+    },
+    "v360": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v361": {
+      "total": 45.05,
+      "normalized": 0.20914577530176415
+    },
+    "v362": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v363": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v364": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v365": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v366": {
+      "total": 44.2,
+      "normalized": 0.2051996285979573
+    },
+    "v367": {
+      "total": 43.349999999999994,
+      "normalized": 0.20125348189415038
+    },
+    "v368": {
+      "total": 43.9,
+      "normalized": 0.20380687093779015
+    },
+    "v369": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v37": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v370": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v371": {
+      "total": 43.05,
+      "normalized": 0.19986072423398327
+    },
+    "v372": {
+      "total": 42.5,
+      "normalized": 0.19730733519034355
+    },
+    "v373": {
+      "total": 42.2,
+      "normalized": 0.19591457753017644
+    },
+    "v374": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v375": {
+      "total": 41.349999999999994,
+      "normalized": 0.19196843082636952
+    },
+    "v376": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v377": {
+      "total": 41.65,
+      "normalized": 0.19336118848653666
+    },
+    "v378": {
+      "total": 40.5,
+      "normalized": 0.18802228412256267
+    },
+    "v379": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v38": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v380": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v381": {
+      "total": 40.8,
+      "normalized": 0.18941504178272978
+    },
+    "v382": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v383": {
+      "total": 39.65,
+      "normalized": 0.18407613741875578
+    },
+    "v384": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v385": {
+      "total": 39.95,
+      "normalized": 0.18546889507892295
+    },
+    "v386": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v387": {
+      "total": 39.099999999999994,
+      "normalized": 0.18152274837511603
+    },
+    "v388": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v389": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v39": {
+      "total": 116.45,
+      "normalized": 0.5406220984215413
+    },
+    "v390": {
+      "total": 38.8,
+      "normalized": 0.18012999071494892
+    },
+    "v391": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v392": {
+      "total": 37.95,
+      "normalized": 0.17618384401114207
+    },
+    "v393": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v394": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v395": {
+      "total": 37.099999999999994,
+      "normalized": 0.17223769730733515
+    },
+    "v396": {
+      "total": 38.25,
+      "normalized": 0.17757660167130918
+    },
+    "v397": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v398": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v399": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v4": {
+      "total": 115.30833333333332,
+      "normalized": 0.5353218817703497
+    },
+    "v40": {
+      "total": 110.2,
+      "normalized": 0.5116063138347261
+    },
+    "v400": {
+      "total": 37.4,
+      "normalized": 0.17363045496750232
+    },
+    "v401": {
+      "total": 36.55,
+      "normalized": 0.16968430826369543
+    },
+    "v402": {
+      "total": 36.25,
+      "normalized": 0.16829155060352832
+    },
+    "v403": {
+      "total": 35.4,
+      "normalized": 0.16434540389972144
+    },
+    "v404": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v405": {
+      "total": 34.55,
+      "normalized": 0.16039925719591455
+    },
+    "v406": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v407": {
+      "total": 35.7,
+      "normalized": 0.16573816155988857
+    },
+    "v408": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v409": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v41": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v410": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v411": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v412": {
+      "total": 33.7,
+      "normalized": 0.15645311049210772
+    },
+    "v413": {
+      "total": 32.849999999999994,
+      "normalized": 0.1525069637883008
+    },
+    "v414": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v415": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v416": {
+      "total": 34.849999999999994,
+      "normalized": 0.1617920148560817
+    },
+    "v417": {
+      "total": 34,
+      "normalized": 0.15784586815227483
+    },
+    "v418": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v419": {
+      "total": 33.15,
+      "normalized": 0.15389972144846795
+    },
+    "v42": {
+      "total": 115.6,
+      "normalized": 0.5366759517177344
+    },
+    "v420": {
+      "total": 32,
+      "normalized": 0.14856081708449395
+    },
+    "v421": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v422": {
+      "total": 32.3,
+      "normalized": 0.1499535747446611
+    },
+    "v423": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v424": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v425": {
+      "total": 31.45,
+      "normalized": 0.14600742804085423
+    },
+    "v426": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v427": {
+      "total": 30.599999999999998,
+      "normalized": 0.14206128133704735
+    },
+    "v428": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v429": {
+      "total": 29.75,
+      "normalized": 0.1381151346332405
+    },
+    "v43": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v430": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v431": {
+      "total": 31.15,
+      "normalized": 0.1446146703806871
+    },
+    "v432": {
+      "total": 28.9,
+      "normalized": 0.1341689879294336
+    },
+    "v433": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v434": {
+      "total": 30.3,
+      "normalized": 0.14066852367688024
+    },
+    "v435": {
+      "total": 28.05,
+      "normalized": 0.13022284122562675
+    },
+    "v436": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v437": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v438": {
+      "total": 29.45,
+      "normalized": 0.13672237697307335
+    },
+    "v439": {
+      "total": 27.2,
+      "normalized": 0.12627669452181986
+    },
+    "v44": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v440": {
+      "total": 28.599999999999998,
+      "normalized": 0.13277623026926647
+    },
+    "v441": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v442": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v443": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v444": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v445": {
+      "total": 27.75,
+      "normalized": 0.1288300835654596
+    },
+    "v446": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v447": {
+      "total": 26.349999999999998,
+      "normalized": 0.12233054781801299
+    },
+    "v448": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v449": {
+      "total": 26.9,
+      "normalized": 0.12488393686165272
+    },
+    "v45": {
+      "total": 109.35,
+      "normalized": 0.5076601671309192
+    },
+    "v450": {
+      "total": 25.5,
+      "normalized": 0.11838440111420613
+    },
+    "v451": {
+      "total": 26.05,
+      "normalized": 0.12093779015784586
+    },
+    "v452": {
+      "total": 24.65,
+      "normalized": 0.11443825441039925
+    },
+    "v453": {
+      "total": 23.8,
+      "normalized": 0.11049210770659239
+    },
+    "v454": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v455": {
+      "total": 22.95,
+      "normalized": 0.1065459610027855
+    },
+    "v456": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v457": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v458": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v459": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v46": {
+      "total": 114.75,
+      "normalized": 0.5327298050139275
+    },
+    "v460": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v461": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v462": {
+      "total": 25.2,
+      "normalized": 0.116991643454039
+    },
+    "v463": {
+      "total": 22.1,
+      "normalized": 0.10259981429897864
+    },
+    "v464": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v465": {
+      "total": 21.25,
+      "normalized": 0.09865366759517177
+    },
+    "v466": {
+      "total": 24.349999999999998,
+      "normalized": 0.11304549675023211
+    },
+    "v467": {
+      "total": 23.5,
+      "normalized": 0.10909935004642525
+    },
+    "v468": {
+      "total": 20.4,
+      "normalized": 0.09470752089136489
+    },
+    "v469": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v47": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v470": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v471": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v472": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v473": {
+      "total": 22.65,
+      "normalized": 0.10515320334261838
+    },
+    "v474": {
+      "total": 19.549999999999997,
+      "normalized": 0.09076137418755802
+    },
+    "v475": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v476": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v477": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v478": {
+      "total": 18.7,
+      "normalized": 0.08681522748375116
+    },
+    "v479": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v48": {
+      "total": 108.5,
+      "normalized": 0.5037140204271123
+    },
+    "v480": {
+      "total": 21.799999999999997,
+      "normalized": 0.1012070566388115
+    },
+    "v481": {
+      "total": 17.85,
+      "normalized": 0.08286908077994429
+    },
+    "v482": {
+      "total": 20.95,
+      "normalized": 0.09726090993500464
+    },
+    "v483": {
+      "total": 17,
+      "normalized": 0.07892293407613742
+    },
+    "v484": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v485": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v486": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v487": {
+      "total": 16.15,
+      "normalized": 0.07497678737233054
+    },
+    "v488": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v489": {
+      "total": 20.1,
+      "normalized": 0.09331476323119778
+    },
+    "v49": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v490": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v491": {
+      "total": 19.25,
+      "normalized": 0.08936861652739089
+    },
+    "v492": {
+      "total": 15.299999999999999,
+      "normalized": 0.07103064066852367
+    },
+    "v493": {
+      "total": 18.4,
+      "normalized": 0.08542246982358402
+    },
+    "v494": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v495": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v496": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v497": {
+      "total": 17.549999999999997,
+      "normalized": 0.08147632311977715
+    },
+    "v498": {
+      "total": 14.45,
+      "normalized": 0.0670844939647168
+    },
+    "v499": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v5": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v50": {
+      "total": 113.89999999999999,
+      "normalized": 0.5287836583101206
+    },
+    "v500": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v501": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v502": {
+      "total": 16.7,
+      "normalized": 0.07753017641597028
+    },
+    "v503": {
+      "total": 15.85,
+      "normalized": 0.0735840297121634
+    },
+    "v504": {
+      "total": 13.6,
+      "normalized": 0.06313834726090993
+    },
+    "v505": {
+      "total": 15,
+      "normalized": 0.06963788300835655
+    },
+    "v506": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v507": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v508": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v509": {
+      "total": 12.75,
+      "normalized": 0.059192200557103065
+    },
+    "v51": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v510": {
+      "total": 14.15,
+      "normalized": 0.06569173630454968
+    },
+    "v511": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v512": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v513": {
+      "total": 11.9,
+      "normalized": 0.055246053853296194
+    },
+    "v514": {
+      "total": 13.299999999999999,
+      "normalized": 0.0617455896007428
+    },
+    "v515": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v516": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v517": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v518": {
+      "total": 11.05,
+      "normalized": 0.05129990714948932
+    },
+    "v519": {
+      "total": 12.45,
+      "normalized": 0.05779944289693593
+    },
+    "v52": {
+      "total": 107.64999999999999,
+      "normalized": 0.49976787372330544
+    },
+    "v520": {
+      "total": 10.2,
+      "normalized": 0.047353760445682444
+    },
+    "v521": {
+      "total": 9.35,
+      "normalized": 0.04340761374187558
+    },
+    "v522": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v523": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v524": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v525": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v526": {
+      "total": 11.6,
+      "normalized": 0.053853296193129056
+    },
+    "v527": {
+      "total": 8.5,
+      "normalized": 0.03946146703806871
+    },
+    "v528": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v529": {
+      "total": 7.6499999999999995,
+      "normalized": 0.035515320334261836
+    },
+    "v53": {
+      "total": 113.05,
+      "normalized": 0.5248375116063138
+    },
+    "v530": {
+      "total": 10.75,
+      "normalized": 0.04990714948932219
+    },
+    "v531": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v532": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v533": {
+      "total": 6.8,
+      "normalized": 0.031569173630454965
+    },
+    "v534": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v535": {
+      "total": 5.95,
+      "normalized": 0.027623026926648097
+    },
+    "v536": {
+      "total": 9.899999999999999,
+      "normalized": 0.04596100278551531
+    },
+    "v537": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v538": {
+      "total": 9.05,
+      "normalized": 0.04201485608170845
+    },
+    "v539": {
+      "total": 5.1,
+      "normalized": 0.023676880222841222
+    },
+    "v54": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v540": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v541": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v542": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v543": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v544": {
+      "total": 8.2,
+      "normalized": 0.03806870937790158
+    },
+    "v545": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v546": {
+      "total": 4.25,
+      "normalized": 0.019730733519034354
+    },
+    "v547": {
+      "total": 7.35,
+      "normalized": 0.034122562674094706
+    },
+    "v548": {
+      "total": 3.4,
+      "normalized": 0.015784586815227482
+    },
+    "v549": {
+      "total": 6.5,
+      "normalized": 0.030176415970287834
+    },
+    "v55": {
+      "total": 106.8,
+      "normalized": 0.49582172701949856
+    },
+    "v550": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v551": {
+      "total": 2.55,
+      "normalized": 0.011838440111420611
+    },
+    "v552": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v553": {
+      "total": 5.65,
+      "normalized": 0.026230269266480966
+    },
+    "v554": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v555": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v556": {
+      "total": 4.8,
+      "normalized": 0.022284122562674095
+    },
+    "v557": {
+      "total": 3.9499999999999997,
+      "normalized": 0.018337975858867223
+    },
+    "v558": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v559": {
+      "total": 3.1,
+      "normalized": 0.014391829155060354
+    },
+    "v56": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v560": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v561": {
+      "total": 2.25,
+      "normalized": 0.010445682451253482
+    },
+    "v562": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v563": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v564": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v565": {
+      "total": 1.7,
+      "normalized": 0.007892293407613741
+    },
+    "v566": {
+      "total": 1.4,
+      "normalized": 0.0064995357474466105
+    },
+    "v567": {
+      "total": 0.85,
+      "normalized": 0.003946146703806871
+    },
+    "v568": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v569": {
+      "total": 0.55,
+      "normalized": 0.0025533890436397404
+    },
+    "v57": {
+      "total": 112.2,
+      "normalized": 0.520891364902507
+    },
+    "v570": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v571": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v572": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v573": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v574": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v58": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v59": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v6": {
+      "total": 2.774,
+      "normalized": 0.012878365831012071
+    },
+    "v60": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v61": {
+      "total": 105.95,
+      "normalized": 0.49187558031569173
+    },
+    "v62": {
+      "total": 111.35,
+      "normalized": 0.5169452181987001
+    },
+    "v63": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v64": {
+      "total": 105.1,
+      "normalized": 0.48792943361188484
+    },
+    "v65": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v66": {
+      "total": 104.25,
+      "normalized": 0.48398328690807796
+    },
+    "v67": {
+      "total": 110.5,
+      "normalized": 0.5129990714948932
+    },
+    "v68": {
+      "total": 103.39999999999999,
+      "normalized": 0.4800371402042711
+    },
+    "v69": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v7": {
+      "total": 0.7583333333333333,
+      "normalized": 0.0035205818632002474
+    },
+    "v70": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v71": {
+      "total": 102.55,
+      "normalized": 0.47609099350046424
+    },
+    "v72": {
+      "total": 109.64999999999999,
+      "normalized": 0.5090529247910863
+    },
+    "v73": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v74": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v75": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v76": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v77": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v78": {
+      "total": 101.7,
+      "normalized": 0.47214484679665736
+    },
+    "v79": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v8": {
+      "total": 125.59400000000001,
+      "normalized": 0.5830733519034355
+    },
+    "v80": {
+      "total": 100.85,
+      "normalized": 0.4681987000928505
+    },
+    "v81": {
+      "total": 100,
+      "normalized": 0.46425255338904364
+    },
+    "v82": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v83": {
+      "total": 108.8,
+      "normalized": 0.5051067780872794
+    },
+    "v84": {
+      "total": 99.14999999999999,
+      "normalized": 0.4603064066852367
+    },
+    "v85": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v86": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v87": {
+      "total": 98.3,
+      "normalized": 0.45636025998142987
+    },
+    "v88": {
+      "total": 107.95,
+      "normalized": 0.5011606313834726
+    },
+    "v89": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v9": {
+      "total": 4.966666666666667,
+      "normalized": 0.0230578768183225
+    },
+    "v90": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v91": {
+      "total": 107.1,
+      "normalized": 0.4972144846796657
+    },
+    "v92": {
+      "total": 97.45,
+      "normalized": 0.45241411327762304
+    },
+    "v93": {
+      "total": 96.6,
+      "normalized": 0.4484679665738161
+    },
+    "v94": {
+      "total": 106.25,
+      "normalized": 0.49326833797585884
+    },
+    "v95": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v96": {
+      "total": 105.39999999999999,
+      "normalized": 0.48932219127205195
+    },
+    "v97": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v98": {
+      "total": 0,
+      "normalized": 0
+    },
+    "v99": {
+      "total": 0,
+      "normalized": 0
+    }
+  }
+}
